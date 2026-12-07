@@ -19,7 +19,7 @@ Resources:
 
 ### Week 48: Exercise Class 11
 
-- Sheet 11 [[PDF][5011]] [[Solutions][6011]]
+- Sheet 11, [[PDF][5011]], [[Solutions][6011]]
 
 [5011]: {{ "/assets/sheets/dm545-sheet11.pdf" | absolute_url }}
 [6011]: {{ "assets/sheets/sol/dm545-sheet11.pdf" | absolute_url }}
@@ -39,7 +39,7 @@ Resources:
 
 ### Week 49: Exercise Sheet 12
 
-- Sheet 12 [[PDF][5012]]
+- Sheet 12, [[PDF][5012]], [[Solutions][6012]]
 
 
 [5012]: {{ "/assets/sheets/dm545-sheet12.pdf" | absolute_url }}
