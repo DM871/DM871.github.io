@@ -1,0 +1,140 @@
+---
+title: "Answers to the Written Exam"
+subtitle: "DM545/DM871 --- Linear and Integer Programming"
+date: "2027-01-15"
+date-format: "full"
+lang: en
+format:
+  pdf:
+    documentclass: article
+    fontsize: 10pt
+    number-sections: false
+    geometry:
+      - a4paper
+      - margin=2.7cm
+header-includes: |
+  \usepackage{fancyhdr}
+  \usepackage{lastpage}
+  \setlength{\headheight}{28pt}
+  \newcommand{\examnumber}{WRITE-YOUR-EXAM-NUMBER-HERE}
+  \pagestyle{fancy}
+  \lhead{{\sc DM545/DM871 -- Written Exam}}
+  \chead{}
+  \rhead{Exam no.: \examnumber}
+  \cfoot{Page \thepage\ of \pageref{LastPage}}
+  \fancypagestyle{plain}{
+    \lhead{Department of Mathematics and Computer Science\\
+    University of Southern Denmark, Odense}
+    \chead{}
+    \rhead{Exam no.: \examnumber}
+    \lfoot{}
+    \rfoot{}
+  }
+---
+
+<!-- How to use this template:                                                 -->
+<!-- 1. Replace WRITE-YOUR-EXAM-NUMBER-HERE in the header-includes of the      -->
+<!--    YAML header with your exam number: it appears in the header of every  -->
+<!--    page. Do not write your name.                                        -->
+<!-- 2. Write the answer to each subtask on its own page: the pages, the      -->
+<!--    headings and the page breaks are already in place.                   -->
+<!-- 3. You may paste the output of your code: a template for code is given -->
+<!--    below. To make it executable, turn the plain code block into a       -->
+<!--    chunk: ```{python} ... ```                                          -->
+<!-- 4. Task 4: fill in the YAML skeleton on the Subtask 4.a page.           -->
+<!-- 5. Render with `quarto render template_answers.qmd` and hand in the     -->
+<!--    PDF.                                                                 -->
+
+**How to use this template.** Replace `WRITE-YOUR-EXAM-NUMBER-HERE` in the
+YAML header with your exam number: it appears in the header of every page.
+Write your answers in Danish or English, under the heading of each subtask,
+one subtask per page. Justify your statements and report the source code
+and the output of any code you use.
+
+Template for code inclusion:
+
+```python
+import numpy as np
+
+```
+
+{{< pagebreak >}}
+
+# Task 1
+
+## Subtask 1.a
+
+<!-- Write your answer here. -->
+
+{{< pagebreak >}}
+
+## Subtask 1.b
+
+<!-- Write your answer here. -->
+
+{{< pagebreak >}}
+
+## Subtask 1.c
+
+<!-- Write your answer here. -->
+
+{{< pagebreak >}}
+
+# Task 2
+
+## Subtask 2.a
+
+<!-- Write your answer here. -->
+
+{{< pagebreak >}}
+
+## Subtask 2.b
+
+<!-- Write your answer here. -->
+
+{{< pagebreak >}}
+
+## Subtask 2.c
+
+<!-- Write your answer here. -->
+
+{{< pagebreak >}}
+
+# Task 3
+
+*This task has a single question and no subtasks: write your whole answer on
+this page.*
+
+{{< pagebreak >}}
+
+# Task 4
+
+## Subtask 4.a
+
+<!-- Write your answer here. -->
+
+Report the search tree in the textual YAML format required by the task.
+Fill in the skeleton below and replicate the node blocks as needed (see the
+example in the exam text):
+
+```
+---
+- name: A
+  parent: 'null'
+  constraint_added: ''
+  dual_bound:
+  solution:
+  children:
+  - name: B
+    parent: A
+    constraint_added:
+    dual_bound:
+    solution:
+    children:
+    - name: C
+      parent: B
+      constraint_added:
+      dual_bound:
+      solution:
+      children:   # e.g. "pruned by integrality"
+```
