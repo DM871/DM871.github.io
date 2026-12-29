@@ -16,12 +16,15 @@ The submissions is digital and must be in PDF format. You will need text,
 mathematical formulas, graphs and code. To typeset your answer the following
 systems are suggested:
 
-- Python Notebook (see [sheet2]({{ "https://github.com/DM871/dm871.github.io/blob/main/notebooks/sheet2.ipynb" | absolute_url }}))
-- Quarto: [tutorial]({{ "tutorials/quarto/quarto" | absolute_url }})
-- Typst: [tutorial]({{ "tutorials/typst/typst" | absolute_url }})
-- LaTeX: [tutorial]({{ "tutorials/latex/latex" | absolute_url }}), [template](/assets/Templates/template_answers.tex) ([PDF](/assets/Templates/template_answers.pdf))
-- Microsoft Word: [template](/assets/Templates/Template_Wordformat.docx)
-- OpenDocument: [template](/assets/Templates/Template_Writerformat.odt)
+- Python Notebook (see [sheet2]({{ "https://github.com/DM871/dm871.github.io/blob/main/notebooks/sheet2.ipynb" | absolute_url }})), [template](/assets/templates/template_answers.ipynb)
+- Quarto: [tutorial]({{ "tutorials/quarto/quarto" | absolute_url }}), [template](/assets/templates/template_answers.qmd)
+- Typst: [tutorial]({{ "tutorials/typst/typst" | absolute_url }}), [template](/assets/templates/template_answers.typ)
+- LaTeX: [tutorial]({{ "tutorials/latex/latex" | absolute_url }}), [template](/assets/templates/template_answers.tex) 
+- Microsoft Word: [template](/assets/templates/template_answers.docx)
+
+<!-- - OpenDocument: [template](/assets/Templates/Template_Writerformat.odt) -->
+
+
 
 ##  Aiding tools
 

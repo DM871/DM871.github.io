@@ -1,0 +1,204 @@
+%%% Answers to the written exam, DM545/DM871
+%%% Linear and Integer Programming, January 15, 2027
+%%%
+%%% 1. Replace WRITE-YOUR-EXAM-NUMBER-HERE below with your exam number:
+%%%    it appears in the header of every page. Do not write your name.
+%%% 2. Write the answer to each subtask on its own page: the pages,
+%%%    the headings and the page breaks are already in place.
+%%% 3. You may paste the output of your code: a template for listings
+%%%    is on page 1.
+%%% 4. Task 4: fill in the YAML skeleton on the Subtask 4.a page.
+%%% 5. Compile with pdflatex (twice) and hand in a single PDF.
+
+%%% Do not change from BEGIN to END
+%%% BEGIN
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[danish,english]{babel}
+\usepackage{graphicx}
+\usepackage[a4paper,margin=2.7cm]{geometry}
+
+\usepackage[sc]{mathpazo}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{enumerate}
+\usepackage{array}
+
+\usepackage{tikz}
+\usetikzlibrary{arrows,decorations.pathmorphing,backgrounds,positioning,fit,matrix}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2ex}
+
+\renewcommand{\vec}[1]{\ensuremath{\mathbf #1}}
+
+%%% Settings for the Instructor
+\newcommand{\courseid}{DM545/DM871}
+\newcommand{\coursename}{Linear and Integer Programming}
+\newcommand{\examdate}{Friday, January 15, 2027}
+\newcommand{\dept}{Department of Mathematics and Computer Science}
+
+%%% Settings for the Student
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\examnumber}{WRITE-YOUR-EXAM-NUMBER-HERE}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{listings}
+\lstset{language=Python,
+  basicstyle=\ttfamily\lst@ifdisplaystyle\footnotesize\fi,
+  stringstyle=\ttfamily,
+  commentstyle=\ttfamily,
+  showstringspaces=false,
+  frame=lines,
+  breaklines=true, tabsize=2,
+  extendedchars=true,inputencoding=utf8
+}
+
+\pagestyle{fancy}
+\lhead{{\sc \courseid\ -- Written Exam}}
+\chead{}
+\rhead{Exam no.: \examnumber}
+\cfoot{Page \thepage\ of \pageref{LastPage}}
+
+\fancypagestyle{plain}{
+\lhead{\dept\\
+University of Southern Denmark, Odense}
+\chead{}
+\rhead{\examdate\\
+Exam no.: \examnumber}
+\lfoot{}
+\rfoot{}
+}
+
+\title{\begin{flushleft}
+\vspace{-4ex}
+\courseid~-- \coursename \\[0.2cm]
+{\Large Answers to the Written Exam\\[0.2cm] \examdate \\[3ex]
+\hrule}
+\end{flushleft}
+}
+
+\date{}
+
+%%% END
+
+\begin{document}
+\maketitle
+
+\bigskip
+{\bfseries How to use this template.} Replace
+\verb=WRITE-YOUR-EXAM-NUMBER-HERE= in the source with your exam
+number: it appears in the header of every page. Write your answers in
+Danish or English, under the heading of each subtask, one subtask
+per page. Justify your statements and report the source code and
+the output of any code you use.
+
+\bigskip
+\bigskip
+Template for source code inclusion (see latex source):
+
+\begin{lstlisting}
+import numpy as np
+
+\end{lstlisting}
+
+\bigskip
+\bigskip
+Template for figure inclusion (see latex source):
+
+\begin{figure}[htb]
+\begin{center}
+%% uncomment the line below and change the figure file.
+%  \includegraphics[width=0.9\textwidth]{myfigure}
+\end{center}
+\end{figure}
+
+%%% Task 1 %%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newpage
+\section*{Task 1}
+\subsection*{Subtask 1.a}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Write your answer here. You may paste the output of your code
+% (see the listing template on page 1).
+
+\newpage
+\subsection*{Subtask 1.b}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Write your answer here.
+
+\newpage
+\subsection*{Subtask 1.c}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Write your answer here.
+
+%%% Task 2 %%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newpage
+\section*{Task 2}
+\subsection*{Subtask 2.a}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Write your answer here.
+
+\newpage
+\subsection*{Subtask 2.b}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Write your answer here.
+
+\newpage
+\subsection*{Subtask 2.c}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Write your answer here.
+
+%%% Task 3 %%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newpage
+\section*{Task 3}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% This task has a single question and no subtasks: write your
+% whole answer on this page.
+
+%%% Task 4 %%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newpage
+\section*{Task 4}
+\subsection*{Subtask 4.a}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Write your answer here: the ILP model, the branch and bound run,
+% and the conclusion in words.
+
+\medskip
+Report the search tree in the textual YAML format required by the
+task. Fill in the skeleton below and replicate the node blocks
+as needed (see the example in the exam text):
+
+\begin{lstlisting}[language=,frame=lines,breaklines=false]
+---
+- name: A
+  parent: 'null'
+  constraint_added: ''
+  dual_bound:
+  solution:
+  children:
+  - name: B
+    parent: A
+    constraint_added:
+    dual_bound:
+    solution:
+    children:
+    - name: C
+      parent: B
+      constraint_added:
+      dual_bound:
+      solution:
+      children:   # e.g. "pruned by integrality"
+\end{lstlisting}
+
+\end{document}
